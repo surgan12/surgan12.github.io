@@ -74,6 +74,10 @@ a:hover {
   text-decoration: none;
 }
 
+body {
+  line-height: 1.45;
+}
+
 body,
 td,
 th,
@@ -81,12 +85,12 @@ tr,
 p,
 a {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px
+  font-size: 15px
 }
 
 strong {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 heading {
@@ -97,7 +101,7 @@ heading {
 
 papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700
 }
 
@@ -108,8 +112,23 @@ name {
 
 .one {
   width: 160px;
-  height: 160px;
   position: relative;
+}
+
+/* paper thumbnails: sit level with the text instead of being pushed down */
+.one img {
+  display: block;
+  margin-top: 0 !important;
+  /* same box for every figure, each shown at its real proportions */
+  width: 200px;
+  height: 120px;
+  object-fit: contain;
+}
+
+/* section titles: a little air above, thin rule below */
+td.section-head {
+  padding: 32px 20px 8px !important;
+  border-bottom: 1px solid #e3e7ec;
 }
 
 .two {
@@ -133,4 +152,73 @@ span.highlight {
 
 li:not(:last-child) {
   margin-bottom: 5px;
+}
+
+/* grant / filing line under each patent title */
+.patent-note {
+  display: block;
+  margin-left: 56px;
+  font-size: small;
+  color: #555;
+}
+
+/* phones: stack everything into one column */
+@media (max-width: 600px) {
+  td {
+    display: block;
+    width: auto !important;
+    max-width: none !important;
+    white-space: normal !important;
+  }
+
+  td[style*="padding:2.5%"],
+  td[style*="padding:12px 20px"],
+  td[style*="padding:20px"] {
+    padding: 8px 16px !important;
+  }
+
+  heading {
+    white-space: normal;
+  }
+
+  td.section-head {
+    padding: 24px 16px 6px !important;
+  }
+
+  /* header: photo and profile links above the bio */
+  tr:has(> td > a > img.hoverZoomLink) {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  td:has(> a > img.hoverZoomLink) {
+    text-align: center;
+  }
+
+  img.hoverZoomLink {
+    display: block;
+    max-width: 220px !important;
+    margin: 0 auto 6px;
+    border-radius: 6px;
+  }
+
+  /* papers: thumbnail on top, full width */
+  .one {
+    width: auto;
+  }
+
+  .one img {
+    width: 100% !important;
+    max-width: 360px;
+    height: auto !important;
+    margin: 4px auto 0 !important;
+  }
+
+  #patents ol {
+    padding-left: 24px;
+  }
+
+  .patent-note {
+    margin-left: 0;
+  }
 }

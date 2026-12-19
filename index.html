@@ -88,8 +88,36 @@
           </tr>
         </tbody></table>
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr id="preprint">
+            <td colspan="2" class="section-head" style="padding:20px;vertical-align:middle">
+              <heading>Preprints</heading>
+            </td>
+          </tr>
+
           <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle;white-space:nowrap;">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
+              <div class="one">
+                  <img src='images/sieve.jpg' width="200" height="120" style="margin-left: -8%;">
+              </div>
+            </td>
+
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
+              <a href="https://arxiv.org/pdf/2611.00351">
+                <papertitle>SIEVE: Preserving Cross-Image Evidence via Depth-Aware Token Compression</papertitle>
+              </a>
+              <br>
+              Nitish Shukla, <u><strong>Surgan Jandial<sup>*</sup></strong></u>, Nhat-Tan Bui<sup>*</sup>, Arun Ross
+              <br> <br>
+              arXiv, 2026 &nbsp;/&nbsp; <a href="https://nitishshukla86.github.io/SIEVE/">project page</a>
+              <p></p>
+              <span class="badge trustworthy">Vision Language Models</span>
+              <span class="badge">Efficient Inference</span>
+            </td>
+          </tr>
+        </tbody></table>
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr>
+            <td class="section-head" style="padding:20px;width:25%;vertical-align:middle;white-space:nowrap;">
               <span style="font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 22px; display: inline;">Select Conference Papers</span><a href="https://scholar.google.com/citations?hl=en&user=1sWyXaoAAAAJ&view_op=list_works&authuser=1" style="font-size:16px;color:rgb(14, 13, 13);margin-left:8px;">[Full list]</a>
             </td>
           </tr>
@@ -135,26 +163,36 @@
 
   .badge {
     display: inline-block;
-    padding: 2px 8px;
+    padding: 1px 8px;
     font-size: 12px;
-    color: white;
-    background-color: green;
+    line-height: 1.6;
+    color: #4a5563;
+    background-color: #eef1f4;
+    border: 1px solid #dfe4ea;
     border-radius: 4px;
-    margin-right: 5px;
+    margin: 0 5px 4px 0;
   }
 
   .badge.trustworthy {
-    background-color: green;
+    color: #1a5aa6;
+    background-color: #e8f0fb;
+    border-color: #cfdff4;
   }
   .badge.issues {
+    color: white;
     background-color: indianred;
+    border-color: indianred;
   }
   .badge.filed {
+    color: white;
     background-color: rgba(0, 136, 247, 0.918);
+    border-color: transparent;
   }
 
   .badge.filing {
+    color: white;
     background-color: rgb(138, 136, 63);
+    border-color: transparent;
   }
 
   .badge:last-child {
@@ -167,12 +205,20 @@
         margin: 0;  /* Removes any margin within cells */
   }
 
-  .award-note,
-  .award-note a {
-    color: #ff0000;
+  .award-note {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 1px 8px;
+    font-style: normal;
+    font-size: 13px;
     font-weight: 700;
-    text-decoration: underline;
+    color: #8a5a00;
+    background-color: #fff5d6;
+    border: 1px solid #ecd391;
+    border-radius: 4px;
   }
+  .award-note a { color: inherit; font-size: inherit; }
+  .award-note a:hover { color: #f09228; }
 
 </style>
 </head>
@@ -186,14 +232,14 @@
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
             <tr onmouseout="regnerf_stop()" onmouseover="regnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                   <img src='images/s2h_dpo.png' width="250" height="120" style="margin-left: -6%; margin-top: 8%;">
               </div>
           
             </td>
           
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               
               <a href="https://arxiv.org/pdf/2604.18512">
                 <papertitle>S2H-DPO: Hardness-Aware Preference Optimization for Vision-Language Models</papertitle>
@@ -214,14 +260,14 @@
 
 
           <tr onmouseout="regnerf_stop()" onmouseover="regnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                   <img src='images/ggr.png' width="250" height="120" style="margin-left: -6%; margin-top: 8%;">
               </div>
           
             </td>
           
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               
               <a href="https://aclanthology.org/2026.findings-eacl.144.pdf">
                 <papertitle>Do GUI Grounders Truly Understand UI Elements?</papertitle>
@@ -241,14 +287,14 @@
 
           
           <tr onmouseout="regnerf_stop()" onmouseover="regnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                   <img src='images/ppla.png' width="250" height="120" style="margin-left: -6%; margin-top: 8%;">
               </div>
           
             </td>
           
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               
               <a href="https://aclanthology.org/2025.findings-emnlp.1382.pdf">
                 <papertitle>On the Fine-Grained Planning Abilities of VLM Web Agents</papertitle>
@@ -272,14 +318,14 @@
 
 
           <tr onmouseout="regnerf_stop()" onmouseover="regnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                   <img src='images/prompt_bias.png' width="250" height="120" style="margin-left: -6%; margin-top: 8%;">
               </div>
           
             </td>
           
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               
               <a href="https://arxiv.org/pdf/2405.10431">
                 <papertitle>Thinking Fair and Slow: On the Efficacy of Structured Prompts for Debiasing Language Models</papertitle>
@@ -301,13 +347,13 @@
   
           					
           <tr onmouseout="malle_stop()" onmouseover="malle_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                 <img src='images/cafie.png' width="200" height="100"  style="margin-top: 12%; margin-left: -7%;">
               </div>
           
             </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2311.05451">
                 <papertitle>All Should Be Equal in the Eyes of Language Models: Counterfactually Aware Fair Text Generation</papertitle>
               </a>
@@ -334,13 +380,13 @@
           </tr>
 <!-- 					
           <tr onmouseout="malle_stop()" onmouseover="malle_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                 <img src='images/retro_cods2023.jpg' width="200" height="100"  style="margin-top: 12%; margin-left: -7%;">
               </div>
           
             </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               <a href="https://dl.acm.org/doi/abs/10.1145/3570991.3571014">
                 <papertitle>Retro-KD: Past States for Regularizing Targets in Teacher-Student Learning</papertitle>
               </a>
@@ -359,12 +405,12 @@
           </tr> -->
 					
           <!-- <tr onmouseout="nerfsuper_stop()" onmouseover="nerfsuper_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                 <img src='images/monomer_wacv23.png' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
               </div>
             </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
 							<a href="https://arxiv.org/pdf/2209.06584.pdf">
                 <papertitle>One-Shot Doc Snippet Detection: Powering Search in Document Beyond Text</papertitle>
               </a>
@@ -385,12 +431,12 @@
             </td>
           </tr> -->
           <tr onmouseout="dreamfusion_stop()" onmouseover="dreamfusion_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                 <img src='images/disundis_eccv2022.png' width="200" height="100" style="margin-top: 12%; margin-left: -8%;">
               </div>
             </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               <a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136730586.pdf">
                 <papertitle>Distilling the Undistillable: Learning from a Nasty Teacher</papertitle>
               </a>
@@ -416,13 +462,13 @@
           </tr>
 					
 			    <tr onmouseout="refnerf_stop()" onmouseover="refnerf_start()">
-			      <td style="padding:20px;width:25%;vertical-align:middle">
+			      <td style="padding:12px 20px;width:25%;vertical-align:middle">
 			        <div class="one">
 			          <img src='images/sac_wacv2022.png' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
 			        </div>
 			     
 			      </td>
-			            <td style="padding:20px;width:75%;vertical-align:middle">
+			            <td style="padding:12px 20px;width:75%;vertical-align:middle">
 			          <a href="https://openaccess.thecvf.com/content/WACV2022/html/Jandial_SAC_Semantic_Attention_Composition_for_Text-Conditioned_Image_Retrieval_WACV_2022_paper.html">
 			            <papertitle>SAC: Semantic Attention Composition for Text-Conditioned Image Retrieval </papertitle>
 			          </a>
@@ -449,13 +495,13 @@
       
           
           <tr onmouseout="mip360_stop()" onmouseover="mip360_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                 <img src='images/retrospective_kdd2020.png'  width="200" height="100" style="margin-top: 12%; margin-left: -8%;">
               </div>
 
             </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2006.13593">
                 <papertitle>Retrospective Loss: Looking Back to Improve Training of Deep Neural Networks</papertitle>
               </a>
@@ -476,12 +522,12 @@
           </tr> 
 
           <tr onmouseout="rawnerf_stop()" onmouseover="rawnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                 <img src='images/sievenet_wacv2020.png' width="200" height="120" style="margin-top: 9%; margin-left: -8%;">
               </div>
             </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2001.06265">
                 <papertitle>SieveNet: A Unified Framework for Robust Image-Based Virtual Try-On</papertitle>
               </a>
@@ -507,23 +553,23 @@
           </tr> 
 					
             <tr>
-            <!-- <td style="padding:20px;width:25%;vertical-align:middle"> -->
+            <!-- <td style="padding:12px 20px;width:25%;vertical-align:middle"> -->
 
-            <td style="padding:5px;width:25%;vertical-align:middle">
+            <td colspan="2" class="section-head" style="padding:5px;vertical-align:middle">
               <heading>Select Workshop Papers</heading>
 
             </td>
           </tr>
    
           <tr onmouseout="regnerf_stop()" onmouseover="regnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                   <img src='images/gatha.png' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
               </div>
 
             </td>
 
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               
               <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjuw-zdi4eBAxV0wjgGHX7OBrcQFnoECAsQAw&url=https%3A%2F%2Fopenaccess.thecvf.com%2Fcontent%2FCVPR2023W%2FCVFAD%2Fpapers%2FJandial_Gatha_Relational_Loss_for_Enhancing_Text-Based_Style_Transfer_CVPRW_2023_paper.pdf&usg=AOvVaw3UEKegC3CA2Sopr6W4tgXc&opi=89978449">
                 <papertitle>Gatha: Relational Loss for enhancing text-based style transfer</papertitle>
@@ -543,14 +589,14 @@
           </tr> 
 <!-- 
           <tr onmouseout="regnerf_stop()" onmouseover="regnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                   <img src='images/gan_drawio.dms' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
               </div>
 
             </td>
 
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               
                 <papertitle>Self-supervised Autoencoder for Correlation-Preserving in Tabular GANs</papertitle>
               <br>
@@ -568,14 +614,14 @@
           </tr>  -->
 
           <!-- <tr onmouseout="regnerf_stop()" onmouseover="regnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                   <img src='images/refresh.png' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
               </div>
 
             </td> -->
 
-            <!-- <td style="padding:20px;width:75%;vertical-align:middle">
+            <!-- <td style="padding:12px 20px;width:75%;vertical-align:middle">
               
               <a href="https://neuripscreativityworkshop.github.io/2023/papers/ml4cd2023_paper24.pdf">
                 <papertitle> Contextual Alchemy: A Framework for Enhanced
@@ -596,14 +642,14 @@
 
 
           <tr onmouseout="regnerf_stop()" onmouseover="regnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                   <img src='images/condition_diffusion_cvpr2022w.png' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
               </div>
 
             </td>
 
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               
               <a href="https://arxiv.org/abs/2205.03859">
                 <papertitle>On Conditioning the Input Noise for Controlled Image Generation with Diffusion Models</papertitle>
@@ -626,12 +672,12 @@
 
 
           <!-- <tr onmouseout="blocknerf_stop()" onmouseover="blocknerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                 <img src='images/stycon_cvprw21.png' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
               </div>
             </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
 							<a href="https://openaccess.thecvf.com/content/CVPR2021W/CVFAD/papers/Chawla_Leveraging_Style_and_Content_Features_for_Text_Conditioned_Image_Retrieval_CVPRW_2021_paper.pdf">
                 <papertitle>Leveraging Style and Content features for Text Conditioned Image Retrieval</papertitle>
               </a>
@@ -652,13 +698,13 @@
           </tr> -->
 					
           <!-- <tr onmouseout="hnerf_stop()" onmouseover="hnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                 <img src='images/advgan.png' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
               </div>
             
             </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/1908.00706">
                 <papertitle>AdvGAN++: Harnessing latent layers for adversary generation</papertitle>
               </a>
@@ -678,12 +724,12 @@
           </tr> -->
 					
           <!-- <tr onmouseout="urf_stop()" onmouseover="urf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td style="padding:12px 20px;width:25%;vertical-align:middle">
               <div class="one">
                 <img src='images/mul_warp.png' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
               </div>
             </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
+            <td style="padding:12px 20px;width:75%;vertical-align:middle">
               <a href="https://openaccess.thecvf.com/content_ICCVW_2019/papers/HBU/Ayush_Robust_Cloth_Warping_via_Multi-Scale_Patch_Adversarial_Loss_for_Virtual_ICCVW_2019_paper.pdf">
                 <papertitle>Robust Cloth Warping via Multi-Scale Patch Adversarial Loss for VirtualTry-On Framework</papertitle>
               </a>
@@ -704,13 +750,13 @@
 
 <!-- 	
   <tr onmouseout="ddp_stop()" onmouseover="ddp_start()">
-    <td style="padding:20px;width:25%;vertical-align:middle">
+    <td style="padding:12px 20px;width:25%;vertical-align:middle">
       <div class="one">
         <img src='images/aux_seg_ton_iccv19.png' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
       </div>
 
     </td>
-    <td style="padding:20px;width:75%;vertical-align:middle">
+    <td style="padding:12px 20px;width:75%;vertical-align:middle">
       <a href="https://openaccess.thecvf.com/content_ICCVW_2019/papers/CVFAD/Ayush_Powering_Virtual_Try-On_via_Auxiliary_Human_Segmentation_Learning_ICCVW_2019_paper.pdf">
         <papertitle>Powering Virtual Try-On via Auxiliary Human Segmentation Learning</papertitle>
       </a>
@@ -739,14 +785,14 @@
 
 
 <tr onmouseout="regnerf_stop()" onmouseover="regnerf_start()" >
-  <td style="padding:20px;width:25%;vertical-align:middle">
+  <td style="padding:12px 20px;width:25%;vertical-align:middle">
     <div class="one">
         <img src='images/stylrel.png' width="200" height="120" style="margin-left: -8%; margin-top: 8%;">
     </div>
 
   </td>
 
-  <td style="padding:20px;width:75%;vertical-align:middle">
+  <td style="padding:12px 20px;width:75%;vertical-align:middle">
     
     <a href="data/pdfs/zzwsyqbqxqqgypdcpjxssbhbxxbgchnh.pdf">
       <papertitle>Leveraging style-based relations for text-conditioned style transfer</papertitle>
@@ -763,7 +809,7 @@
 </tr>  -->
 
   <tr>
-    <td style="padding:20px;vertical-align:middle">
+    <td colspan="2" class="section-head" style="padding:20px;vertical-align:middle">
       <heading>Patents</heading>
     </td>
   </tr>  
@@ -779,24 +825,24 @@
               <td>
                 <ol>
 
-                  <li><span class="badge issues">Issued</span> <strong> Accurately Generating Virtual Try-On Images Utilizing a Unified Neural Network Framework </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 06/08/2021. US Patent number 11030782 </em> </li>
-                  <li><span class="badge issues">Issued</span> <strong> Cloth Warping Using Multi-Scale Patch Adversarial Loss </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 08/03/2021. US Patent number 11080817 </em> </li>
-                  <li><span class="badge issues">Issued</span> <strong> Text-Conditioned Image Search with Transformation, Aggregation, and Composition of Visio-Linguistic Features </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 08/08/2023. US Patent number 11720651 </em> </li>
-                  <li><span class="badge issues">Issued</span> <strong> Model Training with Retrospective Loss </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 10/24/2023. US Patent number 11797823 </em> </li>
-                  <li><span class="badge issues">Issued</span> <strong> Text-Conditioned Image Search Based on Dual-Disentangled Feature Composition </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 01/16/2024. US Patent number 11874902 </em> </li>
-                  <li><span class="badge issues">Issued</span> <strong> Form Structure Similarity Detection </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 10/22/2024. US Patent number 12124497 </em> </li>
-                  <li><span class="badge issues">Issued</span> <strong> Personalized Form Error Correction Propagation </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 08/19/2025. US Patent number 12394236 </em> </li>
-                  <li><span class="badge issues">Issued</span> <strong> Systems and Methods for Data Augmentation </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 12/16/2025. US Patent number 12499180 </em> </li>
-                  <li><span class="badge issues">Issued</span> <strong> Diffusion Model Image Generation </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 02/03/2026. US Patent number 12541821 </em> </li>
-                  <li><span class="badge issues">Issued</span> <strong> A Novel Method and Apparatus for Text-Guided Style Transfer </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 03/03/2026. US Patent number 12567189 </em> </li>
-                  <li><span class="badge issues">Issued</span> <strong> Systems and Methods for Generating Synthetic Tabular Data for Machine Learning and Other Applications </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Application granted on 06/30/2026. US Patent number 12670390 </em> </li>
-                  <li><span class="badge filed">Filed</span> <strong> Regularizing Targets in Model Distillation Utilizing Past State Knowledge of Students </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Filed at the US Patent Office on 8/9/2022 </em> </li>
-                  <li><span class="badge filed">Filed</span> <strong> Knowledge Distillation Using Contextual Semantic Noise </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Filed at the US Patent Office on 2/22/2023 </em> </li>
-                  <li><span class="badge filed">Filed</span> <strong> Systems and Methods for Machine Learning Transferability </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Filed at the US Patent Office on 3/3/2023 </em> </li>
-                  <li><span class="badge filed">Filed</span> <strong> One-Shot Document Snippet Search </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Filed at the US Patent Office on 6/30/2023 </em> </li>
-                  <li><span class="badge filed">Filed</span> <strong> Generating Alternative Examples for Content </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Filed at the US Patent Office on 11/3/2023 </em> </li>
-                  <li><span class="badge filed">Filed</span> <strong> Mask-CLIPstyler: Localized text-based style transfer in images </strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Filed at the US Patent Office on 10/4/2024 </em> </li>
-                    <!-- <li><span class="badge filing">In-Filing</span> <strong> A Novel Framework for Bias Aware Distillation using Student Feedback</strong> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em style="font-size: small;"> Internally approved at Adobe Inc. in December 2023 for filing </em> </li> -->
+                  <li><span class="badge issues">Issued</span> <strong> Accurately Generating Virtual Try-On Images Utilizing a Unified Neural Network Framework </strong> <em class="patent-note"> Application granted on 06/08/2021. US Patent number 11030782 </em> </li>
+                  <li><span class="badge issues">Issued</span> <strong> Cloth Warping Using Multi-Scale Patch Adversarial Loss </strong> <em class="patent-note"> Application granted on 08/03/2021. US Patent number 11080817 </em> </li>
+                  <li><span class="badge issues">Issued</span> <strong> Text-Conditioned Image Search with Transformation, Aggregation, and Composition of Visio-Linguistic Features </strong> <em class="patent-note"> Application granted on 08/08/2023. US Patent number 11720651 </em> </li>
+                  <li><span class="badge issues">Issued</span> <strong> Model Training with Retrospective Loss </strong> <em class="patent-note"> Application granted on 10/24/2023. US Patent number 11797823 </em> </li>
+                  <li><span class="badge issues">Issued</span> <strong> Text-Conditioned Image Search Based on Dual-Disentangled Feature Composition </strong> <em class="patent-note"> Application granted on 01/16/2024. US Patent number 11874902 </em> </li>
+                  <li><span class="badge issues">Issued</span> <strong> Form Structure Similarity Detection </strong> <em class="patent-note"> Application granted on 10/22/2024. US Patent number 12124497 </em> </li>
+                  <li><span class="badge issues">Issued</span> <strong> Personalized Form Error Correction Propagation </strong> <em class="patent-note"> Application granted on 08/19/2025. US Patent number 12394236 </em> </li>
+                  <li><span class="badge issues">Issued</span> <strong> Systems and Methods for Data Augmentation </strong> <em class="patent-note"> Application granted on 12/16/2025. US Patent number 12499180 </em> </li>
+                  <li><span class="badge issues">Issued</span> <strong> Diffusion Model Image Generation </strong> <em class="patent-note"> Application granted on 02/03/2026. US Patent number 12541821 </em> </li>
+                  <li><span class="badge issues">Issued</span> <strong> A Novel Method and Apparatus for Text-Guided Style Transfer </strong> <em class="patent-note"> Application granted on 03/03/2026. US Patent number 12567189 </em> </li>
+                  <li><span class="badge issues">Issued</span> <strong> Systems and Methods for Generating Synthetic Tabular Data for Machine Learning and Other Applications </strong> <em class="patent-note"> Application granted on 06/30/2026. US Patent number 12670390 </em> </li>
+                  <li><span class="badge filed">Filed</span> <strong> Regularizing Targets in Model Distillation Utilizing Past State Knowledge of Students </strong> <em class="patent-note"> Filed at the US Patent Office on 8/9/2022 </em> </li>
+                  <li><span class="badge filed">Filed</span> <strong> Knowledge Distillation Using Contextual Semantic Noise </strong> <em class="patent-note"> Filed at the US Patent Office on 2/22/2023 </em> </li>
+                  <li><span class="badge filed">Filed</span> <strong> Systems and Methods for Machine Learning Transferability </strong> <em class="patent-note"> Filed at the US Patent Office on 3/3/2023 </em> </li>
+                  <li><span class="badge filed">Filed</span> <strong> One-Shot Document Snippet Search </strong> <em class="patent-note"> Filed at the US Patent Office on 6/30/2023 </em> </li>
+                  <li><span class="badge filed">Filed</span> <strong> Generating Alternative Examples for Content </strong> <em class="patent-note"> Filed at the US Patent Office on 11/3/2023 </em> </li>
+                  <li><span class="badge filed">Filed</span> <strong> Mask-CLIPstyler: Localized text-based style transfer in images </strong> <em class="patent-note"> Filed at the US Patent Office on 10/4/2024 </em> </li>
+                    <!-- <li><span class="badge filing">In-Filing</span> <strong> A Novel Framework for Bias Aware Distillation using Student Feedback</strong> <em class="patent-note"> Internally approved at Adobe Inc. in December 2023 for filing </em> </li> -->
 
 
                   </ol>
